@@ -1,1 +1,1 @@
-Welcome to the next-coutrip wiki!
+This wiki's content has been moved to the Notion! website: ''
